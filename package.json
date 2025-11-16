@@ -1,0 +1,53 @@
+{
+  "name": "tajweed-analyzer",
+  "version": "0.1.0",
+  "description": "Lightweight TypeScript library to analyze Arabic Quranic text and annotate Tajweed rules (Noon/Tanwin, Meem Sakinah, Idgham/Ikhfa/Izhar/Iqlab, Qalqalah, Lam Shamsiyyah/Qamariyyah, basic Madd).",
+  "license": "MIT",
+  "author": "Tajweed Analyzer Contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nidzammusthafa/tajweed-analyzer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nidzammusthafa/tajweed-analyzer/issues"
+  },
+  "homepage": "https://nidzammusthafa.github.io/tajweed-analyzer/",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "lint": "eslint . --ext .ts,.tsx || echo 'eslint not configured'",
+    "prepublishOnly": "npm run build && npm run test",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.6.0",
+    "vitest": "^2.0.5"
+  },
+  "keywords": [
+    "tajweed",
+    "quran",
+    "arabic",
+    "nlp",
+    "typescript",
+    "islamic"
+  ]
+}

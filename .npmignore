@@ -1,0 +1,11 @@
+src
+node_modules
+*.log
+*.map
+coverage
+.vscode
+.gitignore
+.DS_Store
+**/*.test.*
+**/__tests__
+examples
